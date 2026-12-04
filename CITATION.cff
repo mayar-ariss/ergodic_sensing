@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper below."
+title: "ergodic_sensing"
+type: software
+authors:
+  - family-names: Ariss
+    given-names: Mayar
+license: MIT
+version: "1.0"
+repository-code: "https://github.com/mayar-ariss/ergodic_sensing"
+preferred-citation:
+  type: article
+  title: "Ergodicity-Informed Adaptive Sensing for Energy-Constrained Urban IoT Networks"
+  authors:
+    - family-names: Ariss
+      given-names: Mayar
+    - family-names: Oyinlola
+      given-names: Oluwatobi
+    - family-names: Mora
+      given-names: Simone
+    - family-names: Santi
+      given-names: Paolo
+    - family-names: Ratti
+      given-names: Carlo
+  journal: "IEEE Internet of Things Journal"
+  volume: 12
+  issue: 24
+  start: 54804
+  end: 54815
+  year: 2025
+  doi: "10.1109/JIOT.2025.3621047"

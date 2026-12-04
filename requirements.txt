@@ -1,0 +1,23 @@
+# GPU libraries (cudf, cuml, cupy, cuspatial, numba) come with the RAPIDS image used by the Dockerfile.
+contextily
+folium
+branca
+geopandas
+shapely
+hdbscan
+hyperopt
+imbalanced-learn
+joblib
+kneed
+matplotlib
+numpy
+pandas
+plotly
+scipy
+scikit-learn
+seaborn
+tqdm
+notebook
+openpyxl
+optuna
+xgboost

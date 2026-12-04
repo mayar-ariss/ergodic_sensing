@@ -13,5 +13,6 @@ RUN pip install --no-cache-dir contextily folium geopandas hyperopt kneed matplo
 # Expose Jupyter Notebook port
 EXPOSE 8888
 
-# Run Jupyter Notebook on container start
-CMD ["jupyter", "notebook", "--ip=0.0.0.0", "--port=8888", "--allow-root", "--NotebookApp.token=''"]
+# Run Jupyter Notebook on container start; open the tokenised URL it prints.
+# Publish the port to your own machine only: docker run ... -p 127.0.0.1:8888:8888
+CMD ["jupyter", "notebook", "--ip=0.0.0.0", "--port=8888", "--allow-root"]
